@@ -5,3 +5,6 @@ ______________________________
 
 ### [JavaScript](https://github.com/CS2613-FA2021/journal-entries-Sangeet0Mv/wiki/JavaScript)
 ______________________________
+
+### [Racket](https://github.com/CS2613-FA2021/journal-entries-Sangeet0Mv/wiki/Racket)
+______________________________

@@ -1,3 +1,3 @@
 Welcome to the Sangeeth's Journal wiki for CS2613!
 
-[Python](https://github.com/CS2613-FA2021/journal-entries-Sangeet0Mv/wiki/Python)
+### [Python](https://github.com/CS2613-FA2021/journal-entries-Sangeet0Mv/wiki/Python)

@@ -8,3 +8,6 @@ ______________________________
 
 ### [Racket](https://github.com/CS2613-FA2021/journal-entries-Sangeet0Mv/wiki/Racket)
 ______________________________
+
+### [MatLab/Octave](https://github.com/CS2613-FA2021/journal-entries-Sangeet0Mv/wiki/MatLab%5COctave)
+______________________________

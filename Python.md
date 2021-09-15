@@ -8,5 +8,5 @@
 |  2)  Python focuses on readability and ease of use |  2)  Java focuses on runtime speed and ease of debugging | 
 |  3)  Python is easier to learn but slower at runtime | 3) Java is more complex but faster during runtime |
 
-## Getting started with Python
+# Getting started with Python
 ## Syntax

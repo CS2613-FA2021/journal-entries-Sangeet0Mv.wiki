@@ -1,2 +1,5 @@
 ## What is Python ?
 **Python** is a Object Oriented Programming language that is used to build and manage various websites and software. It is a language that is made in a more user friendly manner than most other programming languages as it focuses on using basic English syntax for writing the code hence increasing readability. It is also one of the languages used in the commerce stream for finance related programs due its ease of use and reduced cost of maintenance. The large scale uses even include Data Analytics and Machine Learning   
+
+## What makes Python difference from languages like Java ?
+Python | Java

@@ -4,3 +4,4 @@
 ## What makes Python different from languages like Java ?
 | Python | Java |
 |--------|------|
+|        |      |

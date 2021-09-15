@@ -9,4 +9,5 @@
 |  3)  Python is easier to learn but slower at runtime | 3) Java is more complex but faster during runtime |
 
 ## Getting started with Python
-### Syntax_
+### Syntax
+--------------

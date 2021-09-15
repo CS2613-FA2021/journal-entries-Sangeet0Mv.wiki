@@ -10,3 +10,4 @@
 
 ## Getting started with Python
 ### Syntax
+____________

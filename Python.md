@@ -4,4 +4,4 @@
 ## What makes Python different from languages like Java ?
 | Python | Java |
 |--------|------|
-|   Python is interpreted     |   Java is complied  |
+|  *  Python is interpreted     |  *  Java is complied  |

@@ -11,12 +11,25 @@
 # Getting started with Python
 ## Syntax
 The syntax of Python is similar to the syntax of other Object Oriented Programming languages but with slight changes to make it easier for the users to learn and understand. These are the important syntax of Python
+### Data Types
+The data types define what type of data can be or is stored in a variable. Some of the common data types in python are 
+````python
+int
+ 
+char
+
+string 
+
+float 
+
+double
+````
 ### Variables
-Variables are one of the most important part of a program. In most programming languages while declaring a variable we have to assign the variable type as well , but in Python the variable gets the type assigned depending on the first value assigned to it.
+Variables are one of the most important part of a program. In most programming languages while declaring a variable we have to assign the data type as well , but in Python the variable gets the data type assigned depending on the first value assigned to it.
 For Example : 
 ````python
-x  #is the variable here without a type
-x = 5  #now the variable gets the integer type 
-x = "Hello"  #now the variable gets the string type
+x  #is the variable here without a data type
+x = 5  #now the variable gets the integer data type 
+x = "Hello"  #now the variable gets the string data type
 ````
 

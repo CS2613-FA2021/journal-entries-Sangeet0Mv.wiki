@@ -10,3 +10,4 @@
 
 # Getting started with Python
 ## Syntax
+The syntax of Python is similar to the syntax of other Object Oriented Programming languages but with slight changes to make it easier for the users to learn and understand

@@ -12,4 +12,11 @@
 ## Syntax
 The syntax of Python is similar to the syntax of other Object Oriented Programming languages but with slight changes to make it easier for the users to learn and understand. These are the important syntax of Python
 ### Variables
+Variables are one of the most important part of a program. In most programming languages while declaring a variable we have to assign the variable type as well , but in Python the variable gets the type assigned depending on the first value assigned to it.
+For Example : 
+````python
+x //is the variable here without a type
+x = 5 //now the variable gets the integer type 
+x = ""Hello" //now the variable gets the string type
+````
 

@@ -6,4 +6,4 @@
 |--------|------|
 |  1)  Python is interpreted and dynamically typed   |  1)  Java is complied and statically typed |
 |  2)  Python focuses on readability and ease of use |  2)  Java focuses on runtime speed and ease of debugging | 
-|  3) | 3) |
+|  3)  Python is easier to learn but slower at runtime | 3) Java is more complex but faster during runtime |

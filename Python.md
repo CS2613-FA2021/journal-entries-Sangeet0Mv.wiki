@@ -47,5 +47,15 @@ class Dog:
     
         print("Name: " + dog.DogName + " " + "| Weight: " + dog.DogWeight + " " + "| Days: " + dog.DogDays)
 `````
-Here we can see that ````python class Dog: ```` 
+Here we can see that ````class Dog:```` is the line to declare a class and we declared a class called Dog and we can add attributes like instance variables to it if we want.
+Once a class has been declared we need to have a Constructor. A Constructor is what gives values to the basic attributes in a class, it is a fundamental function in a class. 
+For Example :
+````python
+ def __init__(dog , DogName , DogWeight , DogDays)
+    
+        dog.DogName = DogName
+        dog.DogWeight = DogWeight
+        dog.DogDays = DogDays
+````
+Here ````def __init___()````` is the Constructor function to which can have parameters and arguments can be passed to it to assign values to the instance variables of the class. The ````dog```` in ````dog.DogName```` is a reference to the current instances of the class , it can have any name and one common and easy to remember name developers tend to give is ````self````.
 

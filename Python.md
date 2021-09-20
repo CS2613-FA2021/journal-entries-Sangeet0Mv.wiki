@@ -46,5 +46,6 @@ class Dog:
     def toString()
     
         print("Name: " + dog.DogName + " " + "| Weight: " + dog.DogWeight + " " + "| Days: " + dog.DogDays)
-````
+`````
+Here we can see that ````python class Dog: ```` 
 

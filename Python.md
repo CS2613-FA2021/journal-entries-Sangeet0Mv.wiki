@@ -32,4 +32,19 @@ x  #is the variable here without a data type
 x = 5  #now the variable gets the integer data type 
 x = "Hello"  #now the variable gets the string data type
 ````
+### Classes and Objects
+A Class is a collection of operations and statements that define and help create an outline for a certain object. Objects are instances of a class that can be used to call the functions of that particular class. 
+For Example : 
+````python
+class Dog:
+    def __init__(dog , DogName , DogWeight , DogDays)
+    
+        dog.DogName = DogName
+        dog.DogWeight = DogWeight
+        dog.DogDays = DogDays
+        
+    def toString()
+    
+        print("Name: " + dog.DogName + " " + "| Weight: " + dog.DogWeight + " " + "| Days: " + dog.DogDays)
+````
 

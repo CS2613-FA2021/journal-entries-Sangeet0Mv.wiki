@@ -59,3 +59,6 @@ For Example :
 ````
 Here ````def __init___()```` is the Constructor function to which can have parameters and arguments can be passed to it to assign values to the instance variables of the class. The ````dog```` in ````dog.DogName```` is a reference to the current instances of the class , it can have any name and one common and easy to remember name developers tend to give is ````self````.
 
+### Functions
+A Function is a set of statements, a block of code that only runs when it is called. It is reusable and used to perform a single function.
+

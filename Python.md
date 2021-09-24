@@ -60,5 +60,11 @@ For Example :
 Here ````def __init___()```` is the Constructor function to which can have parameters and arguments can be passed to it to assign values to the instance variables of the class. The ````dog```` in ````dog.DogName```` is a reference to the current instances of the class , it can have any name and one common and easy to remember name developers tend to give is ````self````.
 
 ### Functions
-A Function is a set of statements, a block of code that only runs when it is called. It is reusable and used to perform a single function.
-
+A Function is a set of statements, a block of code that only runs when it is called. It is reusable and used to perform a certain operation when it's called.
+For Example : 
+````python
+def toString()
+    
+        print("Name: " + dog.DogName + " " + "| Weight: " + dog.DogWeight + " " + "| Days: " + dog.DogDays)
+````
+From this example it is known that the statement above is a function given the name ````toString()```` while ````()```` is left empty, which is the space where we can add parameters which can take arguments(Values from the user or program) to be used in the function or can be left empty as seen in the ````toString`````function. As seen from the set of statements inside the function deceleration the role of this function is to print the items given within the ````print(" ")```` statement as a string. Therefore we can make n number of functions in a class to do n number of operations.

@@ -1,1 +1,2 @@
-# JavaScript
+# What is JavaScript?
+

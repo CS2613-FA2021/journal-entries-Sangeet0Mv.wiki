@@ -9,4 +9,5 @@
 | It is used for Front-End development | It is used for Back-End development |
 | It is used for the development of Web Applications | It is used to make different types of application |
 
-
+# Basics of JavaScript
+## 

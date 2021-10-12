@@ -17,4 +17,48 @@ The syntax of JavaScript is similar to that of Java but with slight changes as i
 MenuSelect = userSelection[countUsr];
 ````
 
+### Variables
 The variables in JavaScript are important like it is in all programming languages as part of the program as they stores values that we work on while building a web application or software. In JavaScript, variables are declared with the keyword ``let`` or ``var`` as they define if can variable can be duplicated or not.
+The ``let`` keyword is used in the variable declaration, this keyword ensures that the variable cannot be redeclared and the scope of this variable will be limited as the variable cannot be used outside the ``{ }`` it was declared in 
+For Example:
+
+````JavaScript
+{
+    let MenuSelect = "First Option" //the scope of this variable is limited within the brackets
+}
+//therefore, MenuSelect cannot be used here outside the {}
+````
+The other keyword used in the variable declaration is ``var`` which is the opposite of ``let`` as it allows the variable to be redeclared and be used outside of the ``{ }`` they were declared in. This is mainly used if a variable needs to be reused throughout the program.
+For Example:
+
+````JavaScript
+{
+    var MenuSelect = "First Option" //the scope of this variable is open to be used anywhere in the program
+}
+//therefore, MenuSelect can be redeclared and reused outside the {}
+````
+### Classes
+The classes in JavaScript are the set of statements or blueprints of the objects. The syntax of declaring and using class is similar to the class syntax of Java but with slight variations. These classes can contain attributes that describe the object and different types of user-defined functions that the object can use to work in a program.
+For Example:
+
+````JavaScript
+class BigDog extends Dog
+{
+	constructor(BigName , BigWeight , BigDays , BigAge)
+	{
+	        super(BigName , BigWeight , BigDays);
+		this.BigAge = BigAge;
+		
+		if (this.BigAge > 9)
+                {
+                  BigDog.Senior = True
+		}   
+                else
+                {    
+         	  console.log("Error!!")
+		}
+	}
+	
+}
+````
+The class is declared with the ``class`` keyword along with the custom name of the class. One of the most important part of a class is the constructor as it declares the attributes of the class. The constructor is declared using the ``constructor()`` method. 

@@ -10,4 +10,11 @@
 | It is used for the development of Web Applications | It is used to make different types of application |
 
 # Basics of JavaScript
-## 
+## Syntax of JS
+The syntax of JavaScript is similar to that of Java but with slight changes as it is oriented towards the development of web applications. Unlike Python every statement in JavaScript should end with a ``;``. The compiler keeps reading all lines as one statement until it encounters a ``;`` which will lead to errors if the statements are not closed properly with a ``;``. 
+
+````JavaScript
+MenuSelect = userSelection[countUsr];
+````
+
+The variables in JavaScript are important like it is in all programming languages as part of the program as they stores values that we work on while building a web application or software. In JavaScript, variables are declared with the keyword ``let`` or ``var`` as they define if can variable can be duplicated or not.

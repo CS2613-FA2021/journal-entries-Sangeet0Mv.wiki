@@ -68,9 +68,16 @@ For Example:
 ````JavaScript
 constructor(BigName , BigWeight , BigDays , BigAge)
 	{
-	        super(BigName , BigWeight , BigDays);
+	        super(BigName , BigWeight , BigDays); //here the class inherits from another class and has the same constructor , therefore using the "super" keyword 
 		this.BigAge = BigAge;
         }
 ````
 ### Functions
 A JavaScript program is complex and does lots of complex work and many times it will be the same set of statements that have to be repeated throughout the program, therefore in order to avoid writing the same set of statements multiple times and to avoid the program from becoming too hard to read and complex we make use of **Functions**. 
+For Example:
+````JavaScript 
+toString()
+	{
+		return this.DogName + " " + this.DogWeight + " " + this.DogDays; 
+	}
+````

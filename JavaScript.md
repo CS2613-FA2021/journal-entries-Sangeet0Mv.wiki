@@ -61,4 +61,14 @@ class BigDog extends Dog
 	
 }
 ````
-The class is declared with the ``class`` keyword along with the custom name of the class. One of the most important part of a class is the constructor as it declares the attributes of the class. The constructor is declared using the ``constructor()`` method. 
+The class is declared with the ``class`` keyword along with the custom name of the class. One of the most important part of a class is the constructor as it declares the attributes of the class. The constructor is declared using the ``constructor()`` method. In classes, the attributes are usually referenced by the ``this.`` keyword that lets the program know which object is being referenced.
+
+If there is a situation where we have to declare multiple classes of the same type or inheriting from other classes which share similar attributes, we can use the ``super()`` function in the constructor to avoid writing the same constructor function multiple times.
+For Example:
+````JavaScript
+constructor(BigName , BigWeight , BigDays , BigAge)
+	{
+	        super(BigName , BigWeight , BigDays);
+		this.BigAge = BigAge;
+        }
+````

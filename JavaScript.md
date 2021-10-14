@@ -18,7 +18,7 @@ MenuSelect = userSelection[countUsr];
 ````
 
 ### Variables
-The variables in JavaScript are important like it is in all programming languages as part of the program as they stores values that we work on while building a web application or software. In JavaScript, variables are declared with the keyword ``let`` or ``var`` as they define if can variable can be duplicated or not.
+The **Variables** in JavaScript are important like it is in all programming languages as part of the program as they stores values that we work on while building a web application or software. In JavaScript, variables are declared with the keyword ``let`` or ``var`` as they define if can variable can be duplicated or not.
 The ``let`` keyword is used in the variable declaration, this keyword ensures that the variable cannot be redeclared and the scope of this variable will be limited as the variable cannot be used outside the ``{ }`` it was declared in 
 For Example:
 
@@ -38,7 +38,7 @@ For Example:
 //therefore, MenuSelect can be redeclared and reused outside the {}
 ````
 ### Classes
-The classes in JavaScript are the set of statements or blueprints of the objects. The syntax of declaring and using class is similar to the class syntax of Java but with slight variations. These classes can contain attributes that describe the object and different types of user-defined functions that the object can use to work in a program.
+The **Classes** in JavaScript are the set of statements or blueprints of the objects. The syntax of declaring and using class is similar to the class syntax of Java but with slight variations. These classes can contain attributes that describe the object and different types of user-defined functions that the object can use to work in a program.
 For Example:
 
 ````JavaScript
@@ -72,3 +72,5 @@ constructor(BigName , BigWeight , BigDays , BigAge)
 		this.BigAge = BigAge;
         }
 ````
+### Functions
+A JavaScript program is complex and does lots of complex work and many times it will be the same set of statements that have to be repeated throughout the program, therefore in order to avoid writing the same set of statements multiple times and to avoid the program from becoming too hard to read and complex we make use of **Functions**. 

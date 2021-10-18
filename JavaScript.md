@@ -81,3 +81,16 @@ toString()
 		return this.DogName + " " + this.DogWeight + " " + this.DogDays; 
 	}
 ````
+
+## JSON Files
+JSON stands for JavaScript Object Notation which is a bridge of communications between web applications and servers. JSON uses human-readable text to share and store data. It has also become a popular alternative to XML. It is necessary as without it our web application wont be able to access or work with any database or servers on the internet.
+For Example:
+````JavaScript
+//Working with JSON
+		const resObj = JSON.parse(this.responseText);
+
+		let name = resObj.spouses[0].name;
+		
+		console.log(name);
+````
+Here we can see that the JSON object is created that takes the ``responseText`` and communicates with the server to allow to user to work upon the variable as it stores an output taken from that server. 

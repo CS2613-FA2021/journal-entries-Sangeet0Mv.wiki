@@ -94,3 +94,6 @@ For Example:
 		console.log(name);
 ````
 Here we can see that the JSON object is created that takes the ``responseText`` and communicates with the server to allow to user to work upon the variable as it stores an output taken from that server. 
+
+## API Keys 
+While using JavaScript or creating a web application we may have to access the internet and the databases of specific websites to pull information from it, but since the websites belong to private companies or are restricted. To be able to access these databases we need to have an API Key which is a special encrypted string that  

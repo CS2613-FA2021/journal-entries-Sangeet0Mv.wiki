@@ -96,5 +96,8 @@ For Example:
 Here we can see that the JSON object is created that takes the ``responseText`` and communicates with the server to allow to user to work upon the variable as it stores an output taken from that server. 
 
 ## API Keys 
-While using JavaScript or creating a web application we may have to access the internet and the databases of specific websites to pull information from it, but since the websites belong to private companies or are restricted. To be able to access these databases we need to have an API Key which is a special encrypted string that allows the transfer of data from the database to the web application.
-Fun Fact: API stands for Application Programming Interface
+While using JavaScript or creating a web application we may have to access the internet and the databases of specific websites to pull information from it, but since the websites belong to private companies or are restricted. To be able to access these databases we need to have an API Key which is a special encrypted string that allows the transfer of data from the database to the web application. These keys can be provided or requested from the owner of the company that runs that database. 
+
+One of the ways the company or owner ensures security and avoids the misuse of API Keys is by limiting the number of times the database can be accessed by the given API Key. The access limit can range from a one-time access key or even 500 times, it is up to the owner or company.
+
+Fun Fact: **API** stands for **Application Programming Interface**

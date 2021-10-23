@@ -101,3 +101,6 @@ While using JavaScript or creating a web application we may have to access the i
 One of the ways the company or owner ensures security and avoids the misuse of API Keys is by limiting the number of times the database can be accessed by the given API Key. The access limit can range from a one-time access key or even 500 times, it is up to the owner or company.
 
 Fun Fact: **API** stands for **Application Programming Interface**
+
+## XMLHttpRequest
+XMLHttpRequest(XHR) is an object that uses the API Key to communicate with the web servers and has methods that can return, read or modify the data. In simple words, an API Key needs an XHR Object to work as it acts as the lock into which the API Key goes into, to access online servers.

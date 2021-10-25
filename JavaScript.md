@@ -63,7 +63,7 @@ class BigDog extends Dog
 ````
 The class is declared with the ``class`` keyword along with the custom name of the class. One of the most important part of a class is the constructor as it declares the attributes of the class. The constructor is declared using the ``constructor()`` method. In classes, the attributes are usually referenced by the ``this.`` keyword that lets the program know which object is being referenced.
 
-If there is a situation where we have to declare multiple classes of the same type or inheriting from other classes which share similar attributes, we can use the ``super()`` function in the constructor to avoid writing the same constructor function multiple times.
+If there is a situation where we have to declare multiple classes of the same type or inherit from other classes which share similar attributes, we can use the ``super()`` function in the constructor to avoid writing the same constructor function multiple times.
 For Example:
 ````JavaScript
 constructor(BigName , BigWeight , BigDays , BigAge)
@@ -96,11 +96,22 @@ For Example:
 Here we can see that the JSON object is created that takes the ``responseText`` and communicates with the server to allow to user to work upon the variable as it stores an output taken from that server. 
 
 ## API Keys 
-While using JavaScript or creating a web application we may have to access the internet and the databases of specific websites to pull information from it, but since the websites belong to private companies or are restricted. To be able to access these databases we need to have an API Key which is a special encrypted string that allows the transfer of data from the database to the web application. These keys can be provided or requested from the owner of the company that runs that database. 
+While using JavaScript or creating a web application we may have to access the internet and the databases of specific websites to pull information from it, but since the websites belong to private companies or are restricted. To be able to access these databases we need to have an **API Key** which is a special encrypted string that allows the transfer of data from the database to the web application. These keys can be provided or requested from the owner of the company that runs that database. 
 
 One of the ways the company or owner ensures security and avoids the misuse of API Keys is by limiting the number of times the database can be accessed by the given API Key. The access limit can range from a one-time access key or even 500 times, it is up to the owner or company.
 
 Fun Fact: **API** stands for **Application Programming Interface**
 
 ## XMLHttpRequest
-XMLHttpRequest(XHR) is an object that uses the API Key to communicate with the web servers and has methods that can return, read or modify the data. In simple words, an API Key needs an XHR Object to work as it acts as the lock into which the API Key goes into, to access online servers.
+**XMLHttpRequest(XHR)** is an object that uses the API Key to communicate with the web servers and has methods that can return, read or modify the data. In simple words, an API Key needs an XHR Object to work as it acts as the lock into which the API Key goes into, to access online servers.
+ 
+NOTE - Some systems may have issues with declaring the XMLHttpRequest object, especially while using NodeJs. This issue can be resolved by writing the following line into the command prompt and downloading the package.
+````
+npm install xhr2 
+````
+Which is an emulator for the XMLHttpRequest object.
+
+
+## EventListener
+While making web applications we may have to send a request to the internet for performing some functions which is where **EventListeners** comes into play. They are interfaces with functions that wait for a request to be completed and help use that information in the web application that is being developed.
+These EventListeners can be set to be triggered when the user clicks a button or clicks a mouse.

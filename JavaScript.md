@@ -115,3 +115,10 @@ Which is an emulator for the XMLHttpRequest object.
 ## EventListener
 While making web applications we may have to send a request to the internet for performing some functions which is where **EventListeners** comes into play. They are interfaces with functions that wait for a request to be completed and help use that information in the web application that is being developed.
 These EventListeners can be set to be triggered when the user clicks a button or clicks a mouse.
+
+# Conclusion 
+In conclusion JavaScript, like other programming languages is unique in its own way. It is one of the most useful language for developing web applications, but again like every other programming language it has its pros and cons. Some of the personal pros and cons are:
+| Pros | Cons |
+|------|------|
+| It is useful to create unique web applications and allows the user to request and use information from the internet using special interfaces, objects, and functions | Every browser has its own compatibility, as what code might work on one browser may not be supported by another, therefore having to test it on each browser seperately |
+|  |  |

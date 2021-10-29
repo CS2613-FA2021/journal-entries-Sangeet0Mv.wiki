@@ -120,5 +120,5 @@ These EventListeners can be set to be triggered when the user clicks a button or
 In conclusion JavaScript, like other programming languages is unique in its own way. It is one of the most useful language for developing web applications, but again like every other programming language it has its pros and cons. Some of the personal pros and cons are:
 | Pros | Cons |
 |------|------|
-| It is useful to create unique web applications and allows the user to request and use information from the internet using special interfaces, objects, and functions | Every browser has its own compatibility, as what code might work on one browser may not be supported by another, therefore having to test it on each browser seperately |
-|  |  |
+| It is useful to create unique web applications and allows the user to request and use information from the internet using special interfaces, objects, and functions | Every browser has its own compatibility, as what code might work on one browser may not be supported by another, therefore having to test it on each browser separately |
+| JavaScript reduces code length and also allows for various different functions to be implemented in the website that weren't possible without JavaScript | The source code is visible by the user and can be modifies to be used for malicious intent |
